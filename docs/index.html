@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bungalow interior design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#141413,#efede8);--mute:light-dark(#5f5c56,#a9a59c);--plane:light-dark(#ecebe7,#252422);--line:light-dark(#d8d8d4,#3a3936);--acc:#b08a4a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,6vw,52px)}h2{font-size:clamp(28px,4vw,40px);margin-bottom:10px}h3{font-size:22px}
+p{margin:0 0 12px;max-width:68ch}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{position:relative;color:#fff;background:#111 center/cover;min-height:min(72vh,720px);display:flex;align-items:flex-end;padding-top:120px}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,0) 55%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero p{color:#e8e4dc;font-size:18px}
+.nav{display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid var(--line);padding-block:6px}
+.nav a{flex:none;color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+.nav a:hover,.nav a:focus-visible{background:var(--plane);outline:none}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
+.pal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.pal>div{background:var(--plane);padding:20px;border-radius:4px}
+.sw{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 6px}
+.sw span{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--mute);width:84px}
+.sw i{display:block;height:56px;border-radius:3px;border:1px solid var(--line)}
+.plans figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:4px;padding:10px}
+figcaption{font-size:14px;color:var(--mute);padding-top:8px}
+.room{border-top:1px solid var(--line);padding-top:28px;margin-top:36px}
+.room:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.room .head{margin-top:14px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:14px}
+.tag{font-size:14px;color:var(--mute)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px;margin-bottom:18px}
+.shots button{all:unset;cursor:zoom-in;display:block}
+.shots button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.shots img{aspect-ratio:16/9;object-fit:cover;width:100%;border-radius:3px}
+.fin{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:4px 28px;margin:0;padding:0;list-style:none}
+.fin li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.fin b{font-weight:500;color:var(--mute)}
+.brass{color:var(--acc);font-weight:600}
+.notes{background:var(--plane)}
+.notes li{margin-bottom:8px}
+dialog{border:0;padding:0;background:#000;max-width:96vw;max-height:94vh;width:min(1600px,96vw)}
+dialog::backdrop{background:rgba(0,0,0,.85)}
+dialog img{width:100%;height:auto;max-height:86vh;object-fit:contain}
+dialog .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#eee;padding:8px 10px;font-size:15px}
+dialog button{background:#2a2a28;color:#fff;border:0;border-radius:999px;min-height:44px;min-width:44px;padding:0 14px;font:inherit;cursor:pointer}
+dialog button:focus-visible{outline:2px solid var(--acc)}
+</style>
+</head>
+<body>
+
+<header class="hero band">
+  <img src="img/karaoke-3.jpg" alt="Karaoke room with grey U-sofa, projector screen, bronze mirror panels and tall bar tables">
+  <div class="wrap">
+    <h1>Bungalow interior design</h1>
+    <p>Dark, warm luxury where the family gathers, and light oak and travertine calm in the bedrooms. 22 photo-real views across 13 rooms, both floor plans, and the finishes for each room.</p>
+  </div>
+</header>
+
+<nav class="nav band" style="padding-block:6px" aria-label="Sections">
+  <a href="#look">Look</a><a href="#plans">Floor plans</a><a href="#living">Karaoke, dining, kitchen</a><a href="#bedrooms">Master bedrooms</a><a href="#other">Other rooms</a><a href="#baths">Bathrooms</a><a href="#notes">Next steps</a>
+</nav>
+
+<section class="band" id="look">
+  <div class="wrap">
+    <h2>Two moods, one house</h2>
+    <p>The rooms you entertain in are dark and dramatic. The rooms you rest in are light and soft. Brass and bronze mirror run through both, so the house reads as one design.</p>
+    <div class="pal" style="margin-top:20px">
+      <div>
+        <h3>Living spaces: dark luxury</h3>
+        <div class="sw">
+          <span><i style="background:#6b5646"></i>Herringbone oak, smoked</span>
+          <span><i style="background:#4a3326"></i>Walnut veneer</span>
+          <span><i style="background:#d9d6d0"></i>White marble slab</span>
+          <span><i style="background:#2c2b29"></i>Charcoal matte</span>
+          <span><i style="background:#8a8681"></i>Grey velvet</span>
+          <span><i style="background:#9c7a58"></i>Bronze mirror</span>
+          <span><i style="background:#c49a5a"></i>Polished brass</span>
+        </div>
+        <p class="tag">Karaoke room, dining room, kitchen</p>
+      </div>
+      <div>
+        <h3>Private rooms: light warm minimalist</h3>
+        <div class="sw">
+          <span><i style="background:#d9b38c"></i>Herringbone oak, light</span>
+          <span><i style="background:#d8cdbd"></i>Warm greige plaster</span>
+          <span><i style="background:#e2c9a8"></i>Light oak slats</span>
+          <span><i style="background:#ede6da"></i>Ivory boucle</span>
+          <span><i style="background:#cfc3b2"></i>Travertine</span>
+          <span><i style="background:#e9e2d6"></i>Linen drapes</span>
+          <span><i style="background:#c49a5a"></i>Brushed brass</span>
+        </div>
+        <p class="tag">Bedrooms, guest rooms, grandmother's room, bathrooms, family lounge</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="plans" style="background:var(--plane)">
+  <div class="wrap">
+    <h2>Floor plans</h2>
+    <p>The approved layout with furniture. The front of the house and the main gate are at the bottom left. Every ceiling is 3 m.</p>
+    <div class="grid2 plans" style="margin-top:18px">
+      <figure><img src="img/plan-ground.png" alt="Ground floor plan" loading="lazy"><figcaption>Ground floor: karaoke room, dining, kitchen, 3 guest rooms, gym, grandmother's and maid rooms</figcaption></figure>
+      <figure><img src="img/plan-first.png" alt="First floor plan" loading="lazy"><figcaption>1st floor: family lounge, 3 master bedrooms of about 38 m² each, bedroom 4</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="living"><div class="wrap" data-rooms="living"><h2>Karaoke, dining and kitchen</h2></div></section>
+<section class="band" id="bedrooms" style="background:var(--plane)"><div class="wrap" data-rooms="bedrooms"><h2>Master bedrooms</h2></div></section>
+<section class="band" id="other"><div class="wrap" data-rooms="other"><h2>Bedroom 4, guest rooms and grandmother's room</h2></div></section>
+<section class="band" id="baths" style="background:var(--plane)"><div class="wrap" data-rooms="baths"><h2>Bathrooms</h2></div></section>
+
+<section class="band notes" id="notes" style="background:var(--bg)">
+  <div class="wrap">
+    <h2>Before you take this to a contractor</h2>
+    <ul>
+      <li><b>These are design visuals, not construction drawings.</b> An ID firm or contractor will still need measured drawings, electrical and plumbing layouts, and approval for the wall changes (the straightened outer walls and the 9 m² added by the kitchen).</li>
+      <li><b>Materials are a direction, not a product list.</b> "Marble" and "travertine" can be natural stone, porcelain slab or sintered stone, depending on budget.</li>
+      <li><b>Not rendered yet:</b> family lounge, maid room, gym, guest room 2 (same layout as guest room 1), the master 3 and bedroom 4 bathrooms, and the two powder rooms. They follow the same finishes as their wing.</li>
+    </ul>
+  </div>
+</section>
+
+<dialog id="lb" aria-label="Render">
+  <div class="bar"><span id="lbcap"></span><span><button id="lbp" aria-label="Previous">←</button> <button id="lbn" aria-label="Next">→</button> <button id="lbx">Close</button></span></div>
+  <img id="lbimg" alt="">
+</dialog>
+
+<script>
+{
+const ROOMS = [
+ {g:'living', name:'Karaoke room', size:'about 79 m²', shots:[['karaoke-1','View to the 200" screen'],['karaoke-2','Corner view'],['karaoke-3','From the mahjong corner']], fin:[
+  ['Floor','Smoked grey-brown herringbone oak'],
+  ['Walls','Charcoal blackout drapes on the window wall; walnut slat acoustic wall on the stair side, with bronze mirror glinting between the slats'],
+  ['Feature','Bronze-tinted mirror panels with brass edges on both sides of the screen'],
+  ['Seating','Grey velvet U-sofa with rust accent cushions; cream shaggy rug'],
+  ['Tables','Low white marble coffee table; mahjong table with green felt; 2 tall round marble bar tables with black stools'],
+  ['Storage','Full-height smoked glass cabinet along the back wall'],
+  ['AV','About 200" projector screen, ceiling projector, floor-standing speakers and subwoofer'],
+  ['Lighting','Recessed downlights, black track spots, LED ring pendant over the mahjong table']]},
+ {g:'living', name:'Dining room', size:'about 34 m²', shots:[['dining-1','Towards the walnut wall'],['dining-2','Towards the karaoke room']], fin:[
+  ['Floor','Smoked grey-brown herringbone oak'],
+  ['Feature wall','Walnut veneer with thin brass inlay lines, and a large abstract canvas in a polished brass frame'],
+  ['Pillar','Grey veined marble on the stair pillar'],
+  ['Ceiling','Black mirror tray with a warm LED edge over the table'],
+  ['Table','White marble slab table for 12 on a black base'],
+  ['Chairs','Tufted leather dining chairs'],
+  ['Lighting','Two stacked LED ring pendants; glass sliding doors to the terrace']]},
+ {g:'living', name:'Kitchen', size:'about 27 m²', shots:[['kitchen-1','Towards the fridge and window'],['kitchen-2','From the dining side']], fin:[
+  ['Cabinets','Matte charcoal, handle-less'],
+  ['Worktops','White marble slab, with a full-height marble backsplash'],
+  ['Island','Tall marble multipurpose table on black legs, with 6 stools'],
+  ['Appliances','Black double-door fridge, induction hob, brushed steel hood'],
+  ['Lighting','Black tube pendants over the table, LED strip under the wall cabinets']]},
+ {g:'bedrooms', name:'Master bedroom 1', size:'about 38 m²', shots:[['master1-1','Sitting area and bed'],['master1-2','Towards the sofa and lounge door']], fin:[
+  ['Layout','Bed in the enclosed balcony at the front; sitting area with sofa and TV inside'],
+  ['Feature','Full-height light oak slat wall behind the TV; large brass-framed art above the sofa'],
+  ['Soft','Ivory boucle sofa and upholstered bed, sand cushions, linen curtains with sheers'],
+  ['Lighting','Glass globe pendants on brass rods beside the bed, plus downlights']]},
+ {g:'bedrooms', name:'Master bedroom 2', size:'about 38 m²', shots:[['master2-1','Bed and desk'],['master2-2','TV wall and bed']], fin:[
+  ['Layout','Bed facing a light oak slat TV wall; oak desk by the window; small sofa corner'],
+  ['Wardrobe','Walk-in wardrobe with greige lacquer doors'],
+  ['Soft','Ivory boucle, sand throw, linen curtains'],
+  ['Lighting','Glass globe pendants on brass rods, downlights']]},
+ {g:'bedrooms', name:'Master bedroom 3', size:'about 38 m²', shots:[['master3-1','Bed and windows'],['master3-2','Slat wall and sofa corner']], fin:[
+  ['Layout','Bed facing the front; study desk; sofa corner; L-shaped walk-in changing room to the bathroom'],
+  ['Feature','Light oak slat wall with art opposite the bed; brass-framed art above the sofa'],
+  ['Colour','Same palette and tone as master bedroom 2'],
+  ['Lighting','Glass globe pendants on brass rods, downlights']]},
+ {g:'other', name:'Bedroom 4', size:'about 34 m²', shots:[['bedroom4-1','Bed and window'],['bedroom4-2','TV wall and sitting corner']], fin:[
+  ['Feature','Light oak slat wall behind the TV'],
+  ['Furniture','Upholstered bed, two armchairs with a small round table, full wardrobe'],
+  ['Bathroom','Own bathroom next to the existing plumbing']]},
+ {g:'other', name:'Guest rooms', size:'about 18 m² each', shots:[['guest1','Guest room 1'],['guest3','Guest room 3']], fin:[
+  ['Floor','Light oak herringbone'],
+  ['Walls','Warm greige plaster'],
+  ['Furniture','Upholstered queen bed, oak bedside tables, full-height wardrobe'],
+  ['Soft','Linen curtains and sheers, cream rug'],
+  ['Baths','Guest rooms 1 and 2 share a bathroom; guest room 3 shares with the gym']]},
+ {g:'other', name:"Grandmother's room", size:'about 28 m²', shots:[['grandmother-1','Bed and makeup table'],['grandmother-2','Makeup corner']], fin:[
+  ['Feature','Light oak wall behind the bed with a small canvas'],
+  ['Makeup','Oak makeup table with a brass-framed wall mirror and upholstered chair'],
+  ['Access','No steps, wide doors for a walker or wheelchair later'],
+  ['View','Faces the main gate']]},
+ {g:'baths', name:'Master bathrooms', size:'walk-in showers, no bathtubs', shots:[['master1-bath','Master 1 bathroom'],['master2-bath','Master 2 bathroom']], fin:[
+  ['Walls and floor','Warm travertine-look slabs, floor to ceiling'],
+  ['Shower','Walk-in shower with a clear glass screen'],
+  ['Vanity','Floating light oak vanity with stone top and vessel basin (double in master 2); wide wall mirror'],
+  ["Fittings","Brushed brass taps suggested"]]},
+ {g:'baths', name:'Grandmother and maid bathroom', size:'shared, step-free', shots:[['grandmother-bath','Shared bathroom']], fin:[
+  ['Shower','Step-free walk-in shower; grab bars planned beside the shower and WC'],
+  ['Doors','One door from each bedroom'],
+  ['Finish','Same travertine-look slabs as the master bathrooms']]}
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+const all = [];
+for (const r of ROOMS) {
+  const host = document.querySelector(`[data-rooms="${r.g}"]`);
+  const shots = r.shots.map(([f, c]) => { all.push([f, r.name + ' · ' + c]); const i = all.length - 1;
+    return `<figure style="margin:0"><button data-i="${i}" aria-label="Open ${esc(r.name)}: ${esc(c)}"><img src="img/${f}.jpg" alt="${esc(r.name)}: ${esc(c)}" loading="lazy"></button><figcaption>${esc(c)}</figcaption></figure>`; }).join('');
+  host.insertAdjacentHTML('beforeend', `<article class="room"><div class="head"><h3>${esc(r.name)}</h3><span class="tag">${esc(r.size)}</span></div><div class="shots">${shots}</div><ul class="fin">${r.fin.map(([k, v]) => `<li><b>${esc(k)}</b><span>${esc(v)}</span></li>`).join('')}</ul></article>`);
+}
+const lb = document.getElementById('lb'), im = document.getElementById('lbimg'), cap = document.getElementById('lbcap');
+let cur = 0;
+const show = i => { cur = (i + all.length) % all.length; im.src = 'img/' + all[cur][0] + '.jpg'; im.alt = all[cur][1]; cap.textContent = all[cur][1]; };
+document.addEventListener('click', e => { const b = e.target.closest('.shots button'); if (b) { show(+b.dataset.i); lb.showModal(); } });
+document.getElementById('lbx').addEventListener('click', () => lb.close());
+document.getElementById('lbp').addEventListener('click', () => show(cur - 1));
+document.getElementById('lbn').addEventListener('click', () => show(cur + 1));
+lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
+}
+</script>
+</body>
+</html>

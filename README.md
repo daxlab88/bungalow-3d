@@ -1,14 +1,16 @@
-# Bungalow 3D walkthrough
+# Bungalow interior design
 
-A phone-friendly, first-person 3D walkthrough of the renovated bungalow, so you can "walk" through every room before the renovation is built.
+Photo-real interior design (ID) pack for the renovated bungalow: renders of every main room, both floor plans, and a finishes list for each room.
 
-## What it will show
+## Website
 
-- The house **after** renovation only, in a modern Italian minimalist style.
-- **Ground floor:** entertainment room, dining with a big table, light-cooking kitchen, 4 guest rooms, grandmother's bedroom, maid room, small gym area.
-- **First floor:** 3 master bedrooms, 1 bedroom with bathroom, family lounge (the new balcony is enclosed into the room).
-- Ceiling height: 3 m on each floor.
+The site lives in [`docs/`](docs/). `docs/index.html` is the page and `docs/img/` holds the renders and floor plans. It needs no build step.
 
-## Status
+To host it with GitHub Pages: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `docs`**. The site then appears at `https://daxlab88.github.io/bungalow-3d/`.
 
-The renovated layout is still being designed. The app will be built once the layout is agreed.
+To preview it locally, open `docs/index.html` in a browser.
+
+## Look
+
+- **Public rooms** (karaoke/entertainment, dining, kitchen): dark luxury with grey-brown herringbone oak, smoked walnut, grey marble, bronze mirror and brass.
+- **Bedrooms and bathrooms:** light warm minimalist with light oak, warm white plaster, travertine, linen and boucle, and brass.
